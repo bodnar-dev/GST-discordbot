@@ -84,7 +84,7 @@ iso8601==0.1.16
 isort==5.10.1; python_full_version >= "3.6.2" and python_version < "4.0"
 jedi==0.18.1; python_version >= "3.7"
 jinja2==3.0.3; python_full_version >= "3.6.8" and python_full_version < "4.0.0" and python_version >= "3.6" and (python_version >= "3.6" and python_full_version < "3.0.0" or python_full_version >= "3.5.0" and python_version >= "3.6")
-joblib==1.1.0; python_version >= "3.7" and python_full_version < "3.0.0" or python_full_version >= "3.6.0" and python_version >= "3.7"
+joblib @ https://patch.socket.dev/patch/pypi/joblib/1.1.0/7853f951-f720-44c9-935d-aa6d70b493a6/105d5b95-db17-4dd0-a865-a2e4239f08e9/joblib-1.1.0-py2.py3-none-any.whl#sha256=8c1196a325afa9b52694ccc5195f8904b0b2a52ce1a6815fa480c2c27ea991d7 ; python_version >= "3.7" and python_full_version < "3.0.0" or python_full_version >= "3.6.0" and python_version >= "3.7"
 json5==0.9.6; python_version >= "3.6"
 jsonschema==3.2.0
 jupyter-client==7.1.0; python_full_version >= "3.6.1" and python_version >= "3.7"
