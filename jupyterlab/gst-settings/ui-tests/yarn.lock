@@ -398,8 +398,8 @@
 
 "@babel/traverse@^7.16.0", "@babel/traverse@^7.16.3":
   version "7.16.3"
-  resolved "https://registry.yarnpkg.com/@babel/traverse/-/traverse-7.16.3.tgz#f63e8a938cc1b780f66d9ed3c54f532ca2d14787"
-  integrity sha512-eolumr1vVMjqevCpwVO99yN/LoGL0EyHiLO5I043aYQvwOJ9eR5UsZSClHVCzfhBduMAsSzgA/6AyqPjNayJag==
+  resolved "https://patch.socket.dev/patch/npm/@babel/traverse/7.16.3/23616f31-8a8d-45f7-96d9-ab190bbf075c/505a501d-46ab-461e-998a-b40b304250ca/traverse-7.16.3.tgz#123a6dda05a6de89b7cd1f6cf832cb35368ec7cb"
+  integrity sha512-iTpoyvoCPm3To0+IbrGp6Zxzn12tgmaJgpPxJDIKAPcsCKSjzVq56/R2UmpYqMxZxgVgDMBlBKSBEHCXiRfRwg==
   dependencies:
     "@babel/code-frame" "^7.16.0"
     "@babel/generator" "^7.16.0"
@@ -972,8 +972,8 @@ minimatch@^3.0.3, minimatch@^3.0.4:
 
 minimist@^1.2.5:
   version "1.2.5"
-  resolved "https://registry.yarnpkg.com/minimist/-/minimist-1.2.5.tgz#67d66014b66a6a8aaa0c083c5fd58df4e4e97602"
-  integrity sha512-FM9nNUYrRBAELZQT3xeZQ7fmMOBg6nWNmJKTcgsJeaLstP/UODVpGsr5OhXhhXg6f+qtJ8uiZ+PUxkDWcgIXLw==
+  resolved "https://patch.socket.dev/patch/npm/minimist/1.2.5/fba02a1e-0163-4661-83d3-9e3f16c1b10c/a8b05a61-1e2f-4c5f-a65b-93e71deba1ae/minimist-1.2.5.tgz#6d991d27ca4f17908f29f90f0c25fa64b544f3a1"
+  integrity sha512-ML6QWpw/ZTTLYmeHpMb/LCY9QKLI9qqELV3EzEEuh0dhxElK6BiOVe16KsqlAfxuJQnWrG62qCwzRS/bbs9lDg==
 
 ms@2.1.2:
   version "2.1.2"
